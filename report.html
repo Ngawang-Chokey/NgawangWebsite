@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LitterHorn - Report Pollution</title>
+    <link rel="stylesheet" href="n.css">
+</head>
+</html>
+<body>
+    <header>
+        <div class="logo">LitterHorn</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="report.html">Report</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+<section class="report-card">
+    <h2> Report Pollution or Share a Cleanup</h2>
+    <form action="report.html">
+        
+        <div class="input-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="e.g., Ngawang" required>
+        </div>
+        <div class="input-group">
+            <label for="location">Location/Spot</label>
+            <input type="text" id="location" placeholder="e.g., Norzin Lam, Thimphu" required>
+        </div>
+        <div class="input-group">
+            <label for="details">Message & Details</label>
+            <textarea id="details" rows="3" placeholder="Tell us what you spotted, cleaned up, or want to share..." required></textarea>
+        </div>
+        <div class="input-group">
+            <label or="photo">Upload Photo</label>
+            <input type="file" id="'photo" accept="image/*">
+        </div>
+        <button type="submit" class="cute-btn">Post Update</button>
+    </form>
+</section>
+<section class="report-card">
+    <h2>Community Feedback</h2>
+    <form action="report.html">
+        <div class="input-group">
+            <label for="fbName">Your Name</label>
+            <input type="text" id="fbName" name="name" placeholder="e.g., Ngawang" required>
+        </div>
+        <div class="input-group">
+            <label for="fbText">Your Feedback</label>
+            <textarea id="fbText" name="Feedback" rows="3" placeholder="Share your thoughts or suggestions..." required></textarea>
+        </div>
+        <button type="submit" class="cute-btn">Submit Feedback</button>
+    </form>
+</section>
+<footer class="site-footer">
+    <p>&copy; 2026 LitterHorn. All rights reserved.</p>
+    <p class="credits">Credits: Google | Built for a Cleaner, Greener Planet</p>
+</footer>
+</body>
+</html>
